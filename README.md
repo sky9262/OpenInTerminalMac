@@ -1,4 +1,4 @@
-# OpenInTerminal One-Click Installer for macOS
+# OpenInTerminalMac
 
 A simple one-click macOS installer for [OpenInTerminal](https://github.com/Ji4n1ng/OpenInTerminal).
 
@@ -64,7 +64,7 @@ chmod +x /path/to/install-openinterminal-one-click.command
 Example if the repo is on Desktop:
 
 ```bash
-chmod +x ~/Desktop/openinterminal-one-click-installer/install-openinterminal-one-click.command
+chmod +x ~/Desktop/OpenInTerminalMac/install-openinterminal-one-click.command
 ```
 
 Then double-click the file again.
